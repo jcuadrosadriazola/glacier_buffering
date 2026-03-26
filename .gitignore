@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+figures/*.png
+figures/*.pdf
+figures/*.tif
+tables/*.csv
+*.egg-info/
